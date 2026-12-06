@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-05",
-  "weekday": "星期六",
-  "lyric": "不要緊 山野都有霧燈 頑童亦學乖不敢太勇敢 世上有多少個繽紛樂園 任你行",
+  "date": "2026-12-06",
+  "weekday": "星期日",
+  "lyric": "但有你关心存在过 甜也比苦多 是最忧郁的距离 像你的脸总会依稀 时间飞",
   "song": {
-    "title": "任我行",
-    "artist": "陈奕迅",
+    "title": "阴天假期",
+    "artist": "陈慧琳",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-05T03:37:38+00:00",
+    "generated_at": "2026-12-06T03:12:08+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 67,
-    "line_no": 15
+    "candidates": 25,
+    "line_no": 11
   }
 }

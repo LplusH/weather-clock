@@ -1,8 +1,9 @@
-date=2026-12-05
-weekday=星期六
-lyric1=不要緊山野都有霧燈
-lyric2=頑童亦學乖不敢太勇敢
-lyric3=世上有多少個繽紛樂園
-lyric4=任你行
-title=任我行
-artist=陈奕迅
+date=2026-12-06
+weekday=星期日
+lyric1=但有你关心存在过
+lyric2=甜也比苦多
+lyric3=是最忧郁的距离
+lyric4=像你的脸总会依稀
+lyric5=时间飞
+title=阴天假期
+artist=陈慧琳
