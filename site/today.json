@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-07",
-  "weekday": "星期一",
-  "lyric": "看车来船往多久能靠岸 直到那残阳隐入了云端 望同片月圆如阿嬷靠着肩 探寻到记忆深处的柔软",
+  "date": "2026-12-08",
+  "weekday": "星期二",
+  "lyric": "懷著樂觀總有轉機 今天珍惜今天 逢凝望我心所愛的你 我已彷彿會飛",
   "song": {
-    "title": "任白",
-    "artist": "陈慧琳",
+    "title": "今日",
+    "artist": "陈奕迅",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-07T03:24:15+00:00",
+    "generated_at": "2026-12-08T07:39:13+00:00",
     "weather": "cloudy",
-    "special": "節氣·大雪",
+    "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 40,
-    "line_no": 12
+    "candidates": 31,
+    "line_no": 20
   }
 }
