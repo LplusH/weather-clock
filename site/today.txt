@@ -1,8 +1,10 @@
-date=2026-12-11
-weekday=星期五
-lyric1=不要緊山野都有霧燈
-lyric2=頑童亦學乖不敢太勇敢
-lyric3=世上有多少個繽紛樂園
-lyric4=任你行
-title=任我行
+date=2026-12-12
+weekday=星期六
+lyric1=讲下真话好过食素
+lyric2=英：我谂落你又有你个
+lyric3=一套
+lyric4=同人social都系
+lyric5=赞下人好
+lyric6=为左功劳无谓扮清高
+title=任你点
 artist=陈奕迅
