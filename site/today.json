@@ -1,21 +1,24 @@
 {
-  "date": "2026-12-14",
-  "weekday": "星期一",
-  "lyric": "不要緊 山野都有霧燈 頑童亦學乖不敢太勇敢 世上有多少個繽紛樂園 任你行",
+  "date": "2026-12-15",
+  "weekday": "星期二",
+  "lyric": "未曾賣過 仍舊畫畫 只是為了呈現世間光明 來叫開心可散發 無視血色蒼白 忘掉過得蕭煞",
   "song": {
-    "title": "任我行",
-    "artist": "陈奕迅",
+    "title": "畫意",
+    "artist": "王菀之",
     "year": null,
     "hot": 1,
-    "tags": []
+    "tags": [
+      "哲理",
+      "自我"
+    ]
   },
   "meta": {
-    "generated_at": "2026-12-14T09:58:35+00:00",
+    "generated_at": "2026-12-15T16:14:19+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 67,
-    "line_no": 15
+    "candidates": 58,
+    "line_no": 13
   }
 }

@@ -1,8 +1,9 @@
-date=2026-12-14
-weekday=星期一
-lyric1=不要緊山野都有霧燈
-lyric2=頑童亦學乖不敢太勇敢
-lyric3=世上有多少個繽紛樂園
-lyric4=任你行
-title=任我行
-artist=陈奕迅
+date=2026-12-15
+weekday=星期二
+lyric1=未曾賣過仍舊畫畫
+lyric2=只是為了呈現世間光明
+lyric3=來叫開心可散發
+lyric4=無視血色蒼白
+lyric5=忘掉過得蕭煞
+title=畫意
+artist=王菀之
