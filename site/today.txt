@@ -1,9 +1,6 @@
-date=2026-12-15
-weekday=星期二
-lyric1=未曾賣過仍舊畫畫
-lyric2=只是為了呈現世間光明
-lyric3=來叫開心可散發
-lyric4=無視血色蒼白
-lyric5=忘掉過得蕭煞
-title=畫意
-artist=王菀之
+date=2026-12-16
+weekday=星期三
+lyric1=聽到內心學會修補再嵌
+lyric2=別把聲音軟禁
+title=一人之境
+artist=林家謙
