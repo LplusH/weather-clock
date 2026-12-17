@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-16",
-  "weekday": "星期三",
-  "lyric": "聽到內心 學會修補再嵌 別把聲音軟禁",
+  "date": "2026-12-17",
+  "weekday": "星期四",
+  "lyric": "不要緊 山野都有霧燈 頑童亦學乖不敢太勇敢 世上有多少個繽紛樂園 任你行",
   "song": {
-    "title": "一人之境",
-    "artist": "林家謙",
+    "title": "任我行",
+    "artist": "陈奕迅",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-16T09:50:00+00:00",
+    "generated_at": "2026-12-17T02:19:42+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 27,
-    "line_no": 6
+    "candidates": 67,
+    "line_no": 15
   }
 }

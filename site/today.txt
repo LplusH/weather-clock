@@ -1,6 +1,8 @@
-date=2026-12-16
-weekday=星期三
-lyric1=聽到內心學會修補再嵌
-lyric2=別把聲音軟禁
-title=一人之境
-artist=林家謙
+date=2026-12-17
+weekday=星期四
+lyric1=不要緊山野都有霧燈
+lyric2=頑童亦學乖不敢太勇敢
+lyric3=世上有多少個繽紛樂園
+lyric4=任你行
+title=任我行
+artist=陈奕迅
