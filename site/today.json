@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-17",
-  "weekday": "星期四",
-  "lyric": "不要緊 山野都有霧燈 頑童亦學乖不敢太勇敢 世上有多少個繽紛樂園 任你行",
+  "date": "2026-12-18",
+  "weekday": "星期五",
+  "lyric": "息を吸って吐いて、呼吸をやめないで この生命皆平等に始める有限の呼吸で唄って",
   "song": {
-    "title": "任我行",
-    "artist": "陈奕迅",
+    "title": "心呼吸",
+    "artist": "夏韶聲",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-17T02:19:42+00:00",
+    "generated_at": "2026-12-18T01:28:16+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 67,
-    "line_no": 15
+    "candidates": 44,
+    "line_no": 16
   }
 }

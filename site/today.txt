@@ -1,8 +1,8 @@
-date=2026-12-17
-weekday=星期四
-lyric1=不要緊山野都有霧燈
-lyric2=頑童亦學乖不敢太勇敢
-lyric3=世上有多少個繽紛樂園
-lyric4=任你行
-title=任我行
-artist=陈奕迅
+date=2026-12-18
+weekday=星期五
+lyric1=息を吸って吐いて、呼
+lyric2=吸をやめないで
+lyric3=この生命皆平等に始め
+lyric4=る有限の呼吸で唄って
+title=心呼吸
+artist=夏韶聲
