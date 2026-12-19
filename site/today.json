@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-18",
-  "weekday": "星期五",
-  "lyric": "息を吸って吐いて、呼吸をやめないで この生命皆平等に始める有限の呼吸で唄って",
+  "date": "2026-12-19",
+  "weekday": "星期六",
+  "lyric": "就算啦吧你别再感慨 看不到的未来 我曾经说过我会带着你渡过这条河 找一个安静角落盖一个安乐窝",
   "song": {
-    "title": "心呼吸",
-    "artist": "夏韶聲",
+    "title": "季节",
+    "artist": "陈奕迅",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-18T01:28:16+00:00",
+    "generated_at": "2026-12-19T01:15:06+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 44,
-    "line_no": 16
+    "candidates": 18,
+    "line_no": 10
   }
 }
