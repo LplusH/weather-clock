@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-19",
-  "weekday": "星期六",
-  "lyric": "就算啦吧你别再感慨 看不到的未来 我曾经说过我会带着你渡过这条河 找一个安静角落盖一个安乐窝",
+  "date": "2026-12-20",
+  "weekday": "星期日",
+  "lyric": "逐步逐步 進佔世界 通向沒有完 地厚天高 如寂寞難免 誰家有後園 修補破損",
   "song": {
-    "title": "季节",
-    "artist": "陈奕迅",
+    "title": "燕尾蝶",
+    "artist": "Shine",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-19T01:15:06+00:00",
+    "generated_at": "2026-12-20T00:52:54+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 18,
-    "line_no": 10
+    "candidates": 34,
+    "line_no": 7
   }
 }
