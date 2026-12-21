@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-20",
-  "weekday": "星期日",
-  "lyric": "逐步逐步 進佔世界 通向沒有完 地厚天高 如寂寞難免 誰家有後園 修補破損",
+  "date": "2026-12-21",
+  "weekday": "星期一",
+  "lyric": "總有些真笑亦有真痛 來又如風離又如風 或世事通通不過是場夢 人在途中人在時空",
   "song": {
-    "title": "燕尾蝶",
-    "artist": "Shine",
+    "title": "如风",
+    "artist": "王菲",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-20T00:52:54+00:00",
+    "generated_at": "2026-12-21T01:18:48+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 34,
-    "line_no": 7
+    "candidates": 42,
+    "line_no": 32
   }
 }

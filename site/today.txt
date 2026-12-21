@@ -1,8 +1,8 @@
-date=2026-12-20
-weekday=星期日
-lyric1=逐步逐步進佔世界
-lyric2=通向沒有完地厚天高
-lyric3=如寂寞難免誰家有後園
-lyric4=修補破損
-title=燕尾蝶
-artist=Shine
+date=2026-12-21
+weekday=星期一
+lyric1=總有些真笑亦有真痛
+lyric2=來又如風離又如風
+lyric3=或世事通通不過是場夢
+lyric4=人在途中人在時空
+title=如风
+artist=王菲
