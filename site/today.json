@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-21",
-  "weekday": "星期一",
-  "lyric": "總有些真笑亦有真痛 來又如風離又如風 或世事通通不過是場夢 人在途中人在時空",
+  "date": "2026-12-22",
+  "weekday": "星期二",
+  "lyric": "能放低便放低 沉重感可叫机身跌毁 机舱以西 直觉以光速去传递 坐快车乘早机 自此疏于联系",
   "song": {
-    "title": "如风",
-    "artist": "王菲",
+    "title": "冬至",
+    "artist": "麦浚龙",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-21T01:18:48+00:00",
+    "generated_at": "2026-12-22T03:18:23+00:00",
     "weather": "cloudy",
-    "special": null,
+    "special": "節氣·冬至",
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 42,
-    "line_no": 32
+    "candidates": 52,
+    "line_no": 8
   }
 }
