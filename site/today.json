@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-22",
-  "weekday": "星期二",
-  "lyric": "能放低便放低 沉重感可叫机身跌毁 机舱以西 直觉以光速去传递 坐快车乘早机 自此疏于联系",
+  "date": "2026-12-23",
+  "weekday": "星期三",
+  "lyric": "毋須打開天窗 能裝不知也算體諒 狠心揭破真相 無非想 扮誠實來換舒暢 (我不風涼)",
   "song": {
-    "title": "冬至",
-    "artist": "麦浚龙",
+    "title": "天窗",
+    "artist": "周柏豪",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-22T03:18:23+00:00",
+    "generated_at": "2026-12-23T02:14:35+00:00",
     "weather": "cloudy",
-    "special": "節氣·冬至",
+    "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 52,
-    "line_no": 8
+    "candidates": 30,
+    "line_no": 12
   }
 }
