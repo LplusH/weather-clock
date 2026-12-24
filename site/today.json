@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-23",
-  "weekday": "星期三",
-  "lyric": "毋須打開天窗 能裝不知也算體諒 狠心揭破真相 無非想 扮誠實來換舒暢 (我不風涼)",
+  "date": "2026-12-24",
+  "weekday": "星期四",
+  "lyric": "希望在多年以后 还能记得这句问候 在你心头 Merry Christmas to you",
   "song": {
-    "title": "天窗",
-    "artist": "周柏豪",
+    "title": "平安夜",
+    "artist": "梁汉文",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-23T02:14:35+00:00",
+    "generated_at": "2026-12-24T02:31:59+00:00",
     "weather": "cloudy",
-    "special": null,
+    "special": "節日·平安夜",
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 30,
-    "line_no": 12
+    "candidates": 22,
+    "line_no": 17
   }
 }
