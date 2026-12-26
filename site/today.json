@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-25",
-  "weekday": "星期五",
-  "lyric": "我原想与你消磨一生 无奈生命如此短促。 爱人，不要怨我。 爱人，不要恨我。",
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "lyric": "各有各的方向與目的",
   "song": {
-    "title": "明日天涯",
-    "artist": "謝安琪",
+    "title": "灰色轨迹",
+    "artist": "Beyond",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-25T02:29:59+00:00",
+    "generated_at": "2026-12-26T02:17:16+00:00",
     "weather": "cloudy",
-    "special": "節日·聖誕",
+    "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 17,
-    "line_no": 11
+    "candidates": 25,
+    "line_no": 23
   }
 }
