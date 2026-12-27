@@ -1,5 +1,8 @@
-date=2026-12-26
-weekday=星期六
-lyric1=各有各的方向與目的
-title=灰色轨迹
-artist=Beyond
+date=2026-12-27
+weekday=星期日
+lyric1=给自己祝福可以不在乎
+lyric2=才能对别人在乎
+lyric3=有一点帮助
+lyric4=就可以对谁倾诉
+title=笑忘书
+artist=王菲

@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-26",
-  "weekday": "星期六",
-  "lyric": "各有各的方向與目的",
+  "date": "2026-12-27",
+  "weekday": "星期日",
+  "lyric": "给自己祝福 可以不在乎 才能对别人在乎 有一点帮助 就可以对谁倾诉",
   "song": {
-    "title": "灰色轨迹",
-    "artist": "Beyond",
+    "title": "笑忘书",
+    "artist": "王菲",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-26T02:17:16+00:00",
+    "generated_at": "2026-12-27T01:27:03+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 25,
-    "line_no": 23
+    "candidates": 62,
+    "line_no": 25
   }
 }
