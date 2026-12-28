@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-27",
-  "weekday": "星期日",
-  "lyric": "给自己祝福 可以不在乎 才能对别人在乎 有一点帮助 就可以对谁倾诉",
+  "date": "2026-12-28",
+  "weekday": "星期一",
+  "lyric": "白莲子绿莲心 有我心意有天意 谁是我的无名英雄缘来缘去 Yeah",
   "song": {
-    "title": "笑忘书",
-    "artist": "王菲",
+    "title": "雪花飘",
+    "artist": "张国荣",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-27T01:27:03+00:00",
+    "generated_at": "2026-12-28T02:05:45+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 62,
-    "line_no": 25
+    "candidates": 51,
+    "line_no": 31
   }
 }

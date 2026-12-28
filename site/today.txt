@@ -1,8 +1,8 @@
-date=2026-12-27
-weekday=星期日
-lyric1=给自己祝福可以不在乎
-lyric2=才能对别人在乎
-lyric3=有一点帮助
-lyric4=就可以对谁倾诉
-title=笑忘书
-artist=王菲
+date=2026-12-28
+weekday=星期一
+lyric1=白莲子绿莲心
+lyric2=有我心意有天意
+lyric3=谁是我的无名英雄缘来
+lyric4=缘去Yeah
+title=雪花飘
+artist=张国荣
