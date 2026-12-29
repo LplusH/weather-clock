@@ -1,8 +1,8 @@
-date=2026-12-28
-weekday=星期一
-lyric1=白莲子绿莲心
-lyric2=有我心意有天意
-lyric3=谁是我的无名英雄缘来
-lyric4=缘去Yeah
-title=雪花飘
-artist=张国荣
+date=2026-12-29
+weekday=星期二
+lyric1=不要緊山野都有霧燈
+lyric2=頑童亦學乖不敢太勇敢
+lyric3=世上有多少個繽紛樂園
+lyric4=任你行
+title=任我行
+artist=陈奕迅

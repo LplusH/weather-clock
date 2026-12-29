@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-28",
-  "weekday": "星期一",
-  "lyric": "白莲子绿莲心 有我心意有天意 谁是我的无名英雄缘来缘去 Yeah",
+  "date": "2026-12-29",
+  "weekday": "星期二",
+  "lyric": "不要緊 山野都有霧燈 頑童亦學乖不敢太勇敢 世上有多少個繽紛樂園 任你行",
   "song": {
-    "title": "雪花飘",
-    "artist": "张国荣",
+    "title": "任我行",
+    "artist": "陈奕迅",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-28T02:05:45+00:00",
+    "generated_at": "2026-12-29T04:12:21+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 51,
-    "line_no": 31
+    "candidates": 67,
+    "line_no": 15
   }
 }
