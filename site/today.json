@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-29",
-  "weekday": "星期二",
-  "lyric": "不要緊 山野都有霧燈 頑童亦學乖不敢太勇敢 世上有多少個繽紛樂園 任你行",
+  "date": "2026-12-30",
+  "weekday": "星期三",
+  "lyric": "无法爱下去 都要独自地安睡 各自觅寻伴侣 不必说下去",
   "song": {
-    "title": "任我行",
-    "artist": "陈奕迅",
+    "title": "赶",
+    "artist": "陈冠希",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-29T04:12:21+00:00",
+    "generated_at": "2026-12-30T02:39:58+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 67,
-    "line_no": 15
+    "candidates": 33,
+    "line_no": 31
   }
 }

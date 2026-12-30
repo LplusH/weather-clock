@@ -1,8 +1,8 @@
-date=2026-12-29
-weekday=星期二
-lyric1=不要緊山野都有霧燈
-lyric2=頑童亦學乖不敢太勇敢
-lyric3=世上有多少個繽紛樂園
-lyric4=任你行
-title=任我行
-artist=陈奕迅
+date=2026-12-30
+weekday=星期三
+lyric1=无法爱下去
+lyric2=都要独自地安睡
+lyric3=各自觅寻伴侣
+lyric4=不必说下去
+title=赶
+artist=陈冠希
