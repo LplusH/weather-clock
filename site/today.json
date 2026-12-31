@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-30",
-  "weekday": "星期三",
-  "lyric": "无法爱下去 都要独自地安睡 各自觅寻伴侣 不必说下去",
+  "date": "2026-12-31",
+  "weekday": "星期四",
+  "lyric": "寧憑著 耐性與骨氣 維持自尊撐過去",
   "song": {
-    "title": "赶",
-    "artist": "陈冠希",
+    "title": "命硬",
+    "artist": "侧田",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-30T02:39:58+00:00",
+    "generated_at": "2026-12-31T02:35:03+00:00",
     "weather": "cloudy",
     "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 33,
-    "line_no": 31
+    "candidates": 53,
+    "line_no": 28
   }
 }
