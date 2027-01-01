@@ -1,6 +1,10 @@
-date=2026-12-31
-weekday=星期四
-lyric1=寧憑著耐性與骨氣
-lyric2=維持自尊撐過去
-title=命硬
-artist=侧田
+date=2027-01-01
+weekday=星期五
+lyric1=学会小小的都感激
+lyric2=亦算得乐趣
+lyric3=愿以后盛和衰亦容许
+lyric4=我陪著你面对还有恩典
+lyric5=开遍面前寒季终必回暖
+special=元旦
+title=明日恩典
+artist=容祖儿

@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-31",
-  "weekday": "星期四",
-  "lyric": "寧憑著 耐性與骨氣 維持自尊撐過去",
+  "date": "2027-01-01",
+  "weekday": "星期五",
+  "lyric": "学会小小的 都感激 亦算得乐趣 愿以后盛和衰 亦容许 我陪著你面对 还有恩典 开遍面前 寒季终必回暖",
   "song": {
-    "title": "命硬",
-    "artist": "侧田",
+    "title": "明日恩典",
+    "artist": "容祖儿",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2026-12-31T02:35:03+00:00",
+    "generated_at": "2027-01-01T02:42:20+00:00",
     "weather": "cloudy",
-    "special": null,
+    "special": "節日·元旦",
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 53,
-    "line_no": 28
+    "candidates": 38,
+    "line_no": 23
   }
 }
