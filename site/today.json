@@ -1,21 +1,21 @@
 {
-  "date": "2027-01-01",
-  "weekday": "星期五",
-  "lyric": "学会小小的 都感激 亦算得乐趣 愿以后盛和衰 亦容许 我陪著你面对 还有恩典 开遍面前 寒季终必回暖",
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "lyric": "若那天故事重演 让恼火意气沉淀 共你也许有幸较早以前 已组织婚礼盛宴 想开口却诸多不便 怕尴尬又面对面",
   "song": {
-    "title": "明日恩典",
-    "artist": "容祖儿",
+    "title": "天阴",
+    "artist": "陈奕迅",
     "year": null,
     "hot": 1,
     "tags": []
   },
   "meta": {
-    "generated_at": "2027-01-01T02:42:20+00:00",
+    "generated_at": "2027-01-02T02:40:29+00:00",
     "weather": "cloudy",
-    "special": "節日·元旦",
+    "special": null,
     "method": "ai",
     "lyrics_source": "cache",
-    "candidates": 38,
-    "line_no": 23
+    "candidates": 20,
+    "line_no": 9
   }
 }
